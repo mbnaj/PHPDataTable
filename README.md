@@ -36,13 +36,6 @@ DataTables, the editor (Jodit), DOMPurify and the XLSX writer are included.
 composer require mbnaj/php-datatable
 ```
 
-Until the package is on Packagist, tell Composer where it is first:
-
-```bash
-composer config repositories.datatable vcs https://github.com/mbnaj/PHPDataTable
-composer require mbnaj/php-datatable:dev-main
-```
-
 Then copy the scripts and styles to your public folder. Do this again after every update:
 
 ```bash
