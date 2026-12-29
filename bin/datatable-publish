@@ -1,0 +1,10 @@
+#!/usr/bin/env php
+<?php
+// Copies the files for browsers to a public folder: vendor/bin/datatable-publish public/assets/datatable
+require __DIR__ . '/../src/Assets.php';
+
+if (!isset($argv[1])) {
+	fwrite(STDERR, "Usage: datatable-publish <public folder>\n");
+	exit(1);
+}
+echo Mbnaj\DataTable\Assets::publish($argv[1]), " files copied to $argv[1]\n";

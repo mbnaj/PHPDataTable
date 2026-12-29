@@ -1,0 +1,33 @@
+/* Light gray */
+.dt.dt-gray{
+	--dt-size:13px;
+	--dt-control:32px;
+	--dt-radius:3px;
+	--dt-corner:3px;
+	--dt-title:18px;
+	--dt-title-weight:300;
+	--dt-shadow:none;
+	--dt-align:center;
+	--dt-surface:#fff;
+	--dt-field:#FAFAFA;
+	--dt-line:#D9DEE5;
+	--dt-edge:#C3CBD6;
+	--dt-text:#2B3A47;
+	--dt-soft:#5A6876;
+	--dt-accent:#4B5563;
+	--dt-strong:#3F4854;
+	--dt-bar:#4B5563;
+	--dt-bar-text:#fff;
+	--dt-head:#DEE1E5;
+	--dt-head-text:#2F3640;
+	--dt-head-line:#C4C9D0;
+	--dt-odd:#FAFAFA;
+	--dt-even:#fff;
+	--dt-cell-line:#E0E0E0;
+	--dt-row-line:#E0E0E0;
+	--dt-hover:#EEF0F2;
+	--dt-picked:#E0E4E9;
+	--dt-tabs:#fff;
+	--dt-tab:#F2F2F2;
+	--dt-tab-text:#5F6B76;
+}

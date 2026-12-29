@@ -1,0 +1,35 @@
+/* The admin theme "blue": its sizes and colours are the rule at the top of blue.css */
+.dt.dt-blue{
+	--dt-size:13px;
+	--dt-control:32px;
+	--dt-radius:3px;
+	--dt-corner:3px;
+	--dt-title:18px;
+	--dt-title-weight:300;
+	--dt-shadow:0 1px 3px rgba(22,55,83,.16);
+	--dt-align:center;
+	--dt-surface:#F8FAFD;
+	--dt-field:#E9EFF7;
+	--dt-line:#B9C7D8;
+	--dt-edge:#71839A;
+	--dt-text:#24323F;
+	--dt-soft:#43576B;
+	--dt-accent:#005EFF;
+	--dt-strong:#0049C7;
+	--dt-bar:#163753;
+	--dt-bar-text:#fff;
+	--dt-head:#163753;
+	--dt-head-text:#fff;
+	--dt-head-line:#2D4B64;
+	--dt-odd:#EBF1F8;
+	--dt-even:#F8FAFD;
+	--dt-cell-line:#C6D3E2;
+	--dt-row-line:#C6D3E2;
+	--dt-hover:#CBDDF8;
+	--dt-picked:#B5CEF5;
+	--dt-button:#D5E1F0;
+	--dt-tools:#E3EBF5;
+	--dt-tabs:#E3EBF5;
+	--dt-tab:#D5E1F0;
+	--dt-tab-text:#43576B;
+}

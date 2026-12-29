@@ -1,0 +1,33 @@
+/* Peach */
+.dt.dt-pink{
+	--dt-size:13px;
+	--dt-control:32px;
+	--dt-radius:3px;
+	--dt-corner:3px;
+	--dt-title:18px;
+	--dt-title-weight:300;
+	--dt-shadow:none;
+	--dt-align:center;
+	--dt-surface:#fff;
+	--dt-field:#FFF8F4;
+	--dt-line:#D9DEE5;
+	--dt-edge:#C3CBD6;
+	--dt-text:#2B3A47;
+	--dt-soft:#5A6876;
+	--dt-accent:#B0441C;
+	--dt-strong:#983A17;
+	--dt-bar:#8C3A1D;
+	--dt-bar-text:#fff;
+	--dt-head:#FFD6C2;
+	--dt-head-text:#5A2A18;
+	--dt-head-line:#F5BC9F;
+	--dt-odd:#FFF8F4;
+	--dt-even:#fff;
+	--dt-cell-line:#FBDCCB;
+	--dt-row-line:#FBDCCB;
+	--dt-hover:#FFEDE3;
+	--dt-picked:#FFE0D0;
+	--dt-tabs:#fff;
+	--dt-tab:#F2F2F2;
+	--dt-tab-text:#5F6B76;
+}

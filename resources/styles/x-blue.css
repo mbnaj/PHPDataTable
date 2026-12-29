@@ -1,0 +1,33 @@
+/* Sky blue */
+.dt.dt-x-blue{
+	--dt-size:13px;
+	--dt-control:32px;
+	--dt-radius:3px;
+	--dt-corner:3px;
+	--dt-title:18px;
+	--dt-title-weight:300;
+	--dt-shadow:none;
+	--dt-align:center;
+	--dt-surface:#fff;
+	--dt-field:#F7F9FB;
+	--dt-line:#D9DEE5;
+	--dt-edge:#C3CBD6;
+	--dt-text:#2B3A47;
+	--dt-soft:#5A6876;
+	--dt-accent:#0E769D;
+	--dt-strong:#0B6385;
+	--dt-bar:#0E769D;
+	--dt-bar-text:#fff;
+	--dt-head:#0E769D;
+	--dt-head-text:#fff;
+	--dt-head-line:#3C92B1;
+	--dt-odd:#F7F9FB;
+	--dt-even:#fff;
+	--dt-cell-line:#D0D7E5;
+	--dt-row-line:#D0D7E5;
+	--dt-hover:#E3F3FA;
+	--dt-picked:#CBE8F4;
+	--dt-tabs:#fff;
+	--dt-tab:#F2F2F2;
+	--dt-tab-text:#5F6B76;
+}

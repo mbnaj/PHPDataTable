@@ -1,0 +1,24 @@
+{
+    "name": "mbnaj/php-datatable",
+    "description": "A database table as a page: list, search, filters, forms, inline edit, linked tables, actions and XLSX/CSV export. For CodeIgniter 4, plain PHP and any MVC.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["datatable", "datatables", "crud", "admin", "codeigniter4", "bootstrap", "jquery", "xlsx", "rtl"],
+    "homepage": "https://github.com/mbnaj/PHPDataTable",
+    "authors": [{"name": "mbnaj", "homepage": "https://github.com/mbnaj", "role": "Developer"}],
+    "require": {
+        "php": ">=8.1",
+        "ext-gd": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-zip": "*"
+    },
+    "suggest": {
+        "ext-exif": "Turns photos of phones the right way up",
+        "ext-pdo": "For projects without a framework",
+        "codeigniter4/framework": "Has an adapter and the command datatable:publish"
+    },
+    "autoload": {"psr-4": {"Mbnaj\\DataTable\\": "src/"}},
+    "bin": ["bin/datatable-publish"],
+    "scripts": {"test": "@php tests/run.php"}
+}

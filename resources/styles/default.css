@@ -1,0 +1,4 @@
+/* The look of base.css: the colours come from the site (--surface, --field, --line, --text, --soft), so it also follows a dark mode */
+.dt.dt-default{
+	--dt-align:start;
+}
